@@ -1,1 +1,1 @@
-<img src="https://github.com/user-attachments/assets/20e09880-86c5-49e5-b29e-b454acfddbff" height=100> **Report wiki mistakes [here.](https://github.com/GakuseiXIV/Gakujelli/issues/new)**
+<span style="font-size:10;">**Report wiki mistakes [here.](https://github.com/GakuseiXIV/Gakujelli/issues/new)**</span>
