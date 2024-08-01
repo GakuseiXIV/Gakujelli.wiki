@@ -1,4 +1,4 @@
-# Gakujelly Wiki
+# Gakujelli Wiki
 ## Table of Contents
 * [[Guts|Guts]]
 
